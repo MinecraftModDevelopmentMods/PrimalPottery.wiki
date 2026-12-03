@@ -1,0 +1,1 @@
+[Primal Pottery](https://github.com/MinecraftModDevelopmentMods/PrimalPottery/wiki/Home) · [Recipes](https://github.com/MinecraftModDevelopmentMods/PrimalPottery/wiki/Crafting-Recipes) · [Troubleshooting](https://github.com/MinecraftModDevelopmentMods/PrimalPottery/wiki/Troubleshooting) · [Releases](https://github.com/MinecraftModDevelopmentMods/PrimalPottery/releases)
